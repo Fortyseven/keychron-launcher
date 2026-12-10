@@ -1,0 +1,102 @@
+# URLs discovered outside static analysis (catalog discovery, device JSONs,
+# firmware metadata). One URL per line; '#' comments allowed.
+# The crawler fetches these in addition to everything it discovers itself.
+#
+# Example (uncomment once product IDs are known):
+# https://launcher.keychron.com/static/device/<vendor_product_id>/json/v3.json
+# Template-expanded asset URLs (keyLight/joystick/mouse/magnet families)
+# discovered by probing bundle template patterns, 2026-12-10
+https://launcher.keychron.com/assets/keyLight/0.%20None.png
+https://launcher.keychron.com/assets/keyLight/1.%20Solid%20Color.png
+https://launcher.keychron.com/assets/keyLight/2.%20Breathing.png
+https://launcher.keychron.com/assets/keyLight/3.%20Band%20Spiral%20Val.png
+https://launcher.keychron.com/assets/keyLight/4.%20Cycle%20All.png
+https://launcher.keychron.com/assets/keyLight/5.%20Cycle%20Left%20Right.png
+https://launcher.keychron.com/assets/keyLight/6.%20Cycle%20Up%20Down.png
+https://launcher.keychron.com/assets/keyLight/7.%20Rainbow%20Moving%20Chevron.png
+https://launcher.keychron.com/assets/keyLight/8.%20Cycle%20Out%20In.png
+https://launcher.keychron.com/assets/keyLight/9.%20Cycle%20Out%20In%20Dual.png
+https://launcher.keychron.com/assets/keyLight/10.%20Cycle%20Pinwheel.png
+https://launcher.keychron.com/assets/keyLight/11.%20Cycle%20Spiral.png
+https://launcher.keychron.com/assets/keyLight/12.%20Dual%20Beacon.png
+https://launcher.keychron.com/assets/keyLight/13.%20Rainbow%20Beacon.png
+https://launcher.keychron.com/assets/keyLight/14.%20Jellybean%20Raindrops.png
+https://launcher.keychron.com/assets/keyLight/15.%20Pixel%20Rain.png
+https://launcher.keychron.com/assets/keyLight/16.%20Typing%20Heatmap.png
+https://launcher.keychron.com/assets/keyLight/17.%20Digital%20Rain.png
+https://launcher.keychron.com/assets/keyLight/18.%20Reactive%20Simple.png
+https://launcher.keychron.com/assets/keyLight/19.%20Reactive%20Multiwide.png
+https://launcher.keychron.com/assets/keyLight/20.%20Reactive%20Multinexus.png
+https://launcher.keychron.com/assets/keyLight/21.%20Splash.png
+https://launcher.keychron.com/assets/keyLight/22.%20Solid%20Splash.png
+https://launcher.keychron.com/assets/keyLight/23.%20Per%20Key%20Rgb.png
+https://launcher.keychron.com/assets/keyLight/mixRgb.png
+https://launcher.keychron.com/assets/keyLight/mixRgb-light.png
+https://launcher.keychron.com/assets/keyLight/perKeyRgb.png
+https://launcher.keychron.com/assets/keyLight/perKeyRgb-light.png
+https://launcher.keychron.com/assets/joystick/1.png
+https://launcher.keychron.com/assets/joystick/2.png
+https://launcher.keychron.com/assets/joystick/3.png
+https://launcher.keychron.com/assets/joystick/4.png
+https://launcher.keychron.com/assets/joystick/5.png
+https://launcher.keychron.com/assets/joystick/6.png
+https://launcher.keychron.com/assets/joystick/7.png
+https://launcher.keychron.com/assets/joystick/8.png
+https://launcher.keychron.com/assets/joystick/9.png
+https://launcher.keychron.com/assets/joystick/9-light.png
+https://launcher.keychron.com/assets/joystick/10.png
+https://launcher.keychron.com/assets/joystick/10-light.png
+https://launcher.keychron.com/assets/joystick/11.png
+https://launcher.keychron.com/assets/joystick/11-light.png
+https://launcher.keychron.com/assets/joystick/12.png
+https://launcher.keychron.com/assets/joystick/12-light.png
+https://launcher.keychron.com/assets/joystick/13.png
+https://launcher.keychron.com/assets/joystick/14.png
+https://launcher.keychron.com/assets/joystick/21.png
+https://launcher.keychron.com/assets/joystick/22.png
+https://launcher.keychron.com/assets/joystick/30.png
+https://launcher.keychron.com/assets/mouse/dark-lod-mouse.svg
+https://launcher.keychron.com/assets/mouse/mouse-dark.svg
+https://launcher.keychron.com/assets/mouse/dark-mouse-battery.svg
+https://launcher.keychron.com/assets/mouse/dark-mouse-battery-charge.svg
+https://launcher.keychron.com/assets/mouse/dark-mouse-wheel-up.svg
+https://launcher.keychron.com/assets/mouse/dark-mouse-wheel-down.svg
+https://launcher.keychron.com/assets/mouse/dark-mouse-wheel-left.svg
+https://launcher.keychron.com/assets/mouse/dark-mouse-wheel-right.svg
+https://launcher.keychron.com/assets/mouse/dark-mouse-wheel-pressed.svg
+https://launcher.keychron.com/assets/mouse/dark-mouse-wheel-right-left.svg
+https://launcher.keychron.com/assets/mouse/dark-mouse-wheel-up-down.svg
+https://launcher.keychron.com/assets/mouse/light-lod-mouse.svg
+https://launcher.keychron.com/assets/mouse/mouse-light.svg
+https://launcher.keychron.com/assets/mouse/light-mouse-battery.svg
+https://launcher.keychron.com/assets/mouse/light-mouse-battery-charge.svg
+https://launcher.keychron.com/assets/mouse/light-mouse-wheel-up.svg
+https://launcher.keychron.com/assets/mouse/light-mouse-wheel-down.svg
+https://launcher.keychron.com/assets/mouse/light-mouse-wheel-left.svg
+https://launcher.keychron.com/assets/mouse/light-mouse-wheel-right.svg
+https://launcher.keychron.com/assets/mouse/light-mouse-wheel-pressed.svg
+https://launcher.keychron.com/assets/mouse/light-mouse-wheel-right-left.svg
+https://launcher.keychron.com/assets/mouse/light-mouse-wheel-up-down.svg
+https://launcher.keychron.com/assets/mouse/mos-demo.svg
+https://launcher.keychron.com/assets/mouse/radio/check.svg
+https://launcher.keychron.com/assets/mouse/radio/check-light.svg
+https://launcher.keychron.com/assets/mouse/he-scalc-dark.svg
+https://launcher.keychron.com/assets/mouse/he-scalc-light.svg
+https://launcher.keychron.com/assets/mouse/he/axis1.png
+https://launcher.keychron.com/assets/mouse/he/axis2.png
+https://launcher.keychron.com/assets/keyboard/magnet/lkp.png
+# Reference data validated during catalog discovery, 2026-12-10:
+# - vendor_product_id = (VID << 16) | PID; NO product-list endpoint exists.
+# - M6 8K (mouse) used as a known-good reference product (VID 0x3434, PID 0xD049).
+https://launcher.keychron.com/static/device/875876425/json/v3.json
+https://launcher.keychron.com/vapi/v2/product/875876425
+https://launcher.keychron.com/vapi/v2/version
+https://launcher.keychron.com/vapi/v2/layouts
+
+# Keychron K10 HE V3 ANSI RGB — VID 0x3434 / PID 0x0EA7 -> vendor_product_id 875826855
+# (identified by owner via lsusb, 2026-12-10). Category "HE系列", support_update=1,
+# support_bluetooth_update=0. Firmware v1.0.0 hosted on Shopify CDN (external/).
+https://launcher.keychron.com/static/device/875826855/json/v3.json
+https://launcher.keychron.com/vapi/v2/product/875826855
+https://launcher.keychron.com/vapi/v2/firmware/875826855
+https://cdn.shopify.com/s/files/1/0059/0630/1017/files/k10_he_v3_ansi_v1.0.0_2607171742.bin?v=1784597969
