@@ -1,0 +1,9 @@
+# Archive contents are large binaries; provenance files stay tracked.
+archive/*
+!archive/README.md
+!archive/MANIFEST.tsv
+
+# Working temp files
+tmp/
+__pycache__/
+*.pyc
