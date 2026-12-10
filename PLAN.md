@@ -104,12 +104,16 @@ the K10 HE over USB.
       firmware flow), i18n, settings persistence.
 
 ### 2.2 Document the protocol
-- [ ] `docs/protocol.md`: handshake/open sequence, HID report IDs and sizes, command set
-      (get/set keymap, lighting, macros, HE analog params), chunked-write mechanics,
-      timeouts/retries, error responses.
-- [ ] Include byte-level examples **captured from the K10 HE** (see 2.3) — the doc must be
-      evidence-based, not guesswork.
-- [ ] Document the device-JSON v3 schema (fields, enums, per-feature capability flags).
+- [x] `docs/protocol.md` — written 2026-12-10 from static analysis: handshake sequence,
+      both transport families (FR/VIA report-0 path; "8k" report-178 path with 0xAA 0x55
+      framing), full command tables (VIA 0x01–0x15, KC extensions 0xA0–0xAC, KC_HE/AMC
+      ×19, KC_RGB ×10, KC_MISC partial, legacy debounce 0xB0), verified wire formats,
+      endianness rules, timeouts/retries, firmware flow.
+- [ ] Append byte-level examples **captured from the K10 HE** (see 2.3) — doc is
+      evidence-based from code; live captures will confirm/extend it.
+- [ ] Device-JSON v3 schema write-up — K10 HE's schema fields already analyzed
+      (name/vendorProductId/firmwareVersion/feature/extra.he/menus/keycodes/
+      customKeycodes/matrix/layouts); dedicated doc lands with 2.4 feature inventory.
 
 ### 2.3 Smoke tests outside the browser (K10 HE, USB)
 - [ ] Pick harness language: start with a thin Rust crate (`hidapi` bindings) since the

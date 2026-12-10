@@ -7,3 +7,6 @@ archive/*
 tmp/
 __pycache__/
 *.pyc
+
+# Generated analysis artifacts (regenerate: tools/analysis/beautify.sh)
+analysis/src/*.beautified.js
